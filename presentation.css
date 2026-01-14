@@ -1,0 +1,143 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --animate-speed: 2s;
+}
+
+a {
+  text-decoration: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 4rem;
+  color: #fff;
+}
+
+/* page text */
+.page h1 {
+  font-size: 4rem;
+  line-height: 1.3;
+  margin: 2rem;
+}
+
+.page p {
+  font-size: 1.3rem;
+}
+
+/* page backgrounds */
+#page-1 {
+  background: linear-gradient(rgba(5, 15, 30, 0.75), rgba(5, 15, 30, 0.75)),
+    url(ai-generated-9062778.jpg) center/cover no-repeat;
+}
+
+#page-2 {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.9),
+    rgba(5, 10, 25, 0.95)
+  );
+}
+
+#page-3 {
+  background: linear-gradient(rgba(5, 15, 30, 0.75), rgba(5, 15, 30, 0.75)),
+    url(carl-heyerdahl-KE0nC8-58MQ-unsplash.jpg) center/cover no-repeat;
+}
+
+#page-4 {
+  background: linear-gradient(rgba(5, 15, 30, 0.75), rgba(5, 15, 30, 0.75)),
+    url(huy-phan-eIioBNJFufI-unsplash.jpg) center/cover no-repeat;
+}
+
+.par-2 {
+  margin-top: 2rem;
+}
+
+/* buttons */
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #141e30;
+  color: #fff;
+  opacity: 0.6;
+  margin-top: 3rem;
+  font-size: 1.1rem;
+  border: none;
+  transition: all 0.5s ease-in;
+}
+
+.btn:hover {
+  background-color: #243b55;
+}
+
+.btn-dark {
+  background-color: #243b55;
+}
+
+.btn-dark:hover {
+  opacity: 0.6;
+}
+
+/* animations */
+#page-1 h1 {
+  transform: translateY(-1200px);
+  animation: headingMove var(--animate-speed) forwards ease-in;
+}
+
+#page-1 p {
+  transform: translateX(-8200px);
+  animation: textMove var(--animate-speed) forwards ease-in;
+}
+
+@keyframes headingMove {
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes textMove {
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .page {
+    padding: 0 1.5rem; /* reduce side padding */
+    height: auto; /* allow content to flow */
+    min-height: 100vh; /* still keep full-screen look */
+  }
+
+  .page h1 {
+    font-size: 2.3rem; /* smaller heading */
+    line-height: 1.2;
+    margin: 1rem 0;
+  }
+
+  .page p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
